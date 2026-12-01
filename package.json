@@ -1,0 +1,21 @@
+{
+  "name": "es6_modules",
+  "version": "1.0.0",
+  "description": "An Awesome Books app built with ES6 modules",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tercy237/ES6_Modules.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/tercy237/ES6_Modules/issues"
+  },
+  "homepage": "https://github.com/tercy237/ES6_Modules#readme"
+}

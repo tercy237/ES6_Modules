@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awesome Books</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <header class="top-bar">
+    <h1 class="logo">Awesome Books</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#list" class="active" data-section="list">List</a></li>
+        <li><a href="#add-new" data-section="add-new">Add new</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <p id="date" class="date"></p>
+  </header>
+
+  <main class="container">
+    <section id="list" class="section active">
+      <h2>All awesome books</h2>
+      <div id="book-list" class="book-list"></div>
+    </section>
+
+    <section id="add-new" class="section">
+      <h2>Add a new book</h2>
+      <form id="form" class="add-form">
+        <input type="text" id="title" name="title" placeholder="Title" autocomplete="off">
+        <input type="text" id="author" name="author" placeholder="Author" autocomplete="off">
+        <button type="submit">Add</button>
+      </form>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact information</h2>
+      <p>Do you have questions or suggestions? Please contact us:</p>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:mbiydzenyuytercy@gmail.com">mbiydzenyuytercy@gmail.com</a></li>
+        <li>Phone:650226597</li>
+        <li>Address: Yaoundé 6- Akok-Ndoe Cameroon </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">Copyright &copy; Awesome Book|| powered by CODEGISOFT SARL </footer>
+
+  <script type="module" src="index.js"></script>
+</body>
+</html>
