@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  background: url("./assets/images/library_background.png") center / cover no-repeat fixed;
+  color: #222;
+}
+
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 24px;
+  border-bottom: 2px solid #222;
+  background: #fff;
+}
+
+.logo {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #222;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  padding-bottom: 2px;
+}
+
+.nav-links a:hover {
+  color: #0057b8;
+}
+
+.nav-links a.active {
+  color: #0057b8;
+  border-bottom: 2px solid #0057b8;
+}
+
+.date {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.container {
+  flex: 1;
+  width: 100%;
+  max-width: 640px;
+  margin: 10px auto;
+  padding: 0 16px;
+}
+
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+
+#contact,
+#contact a {
+  color: #fff;
+}
+
+h2 {
+  margin: 0 0 1px;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.book-list {
+  border: 2px solid #222;
+}
+
+.book {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 24px;
+  background: #fff;
+}
+
+.book p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.grey-book {
+  background: #ddd;
+}
+
+.add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 10px;
+  border: 2px solid #222;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+button {
+  padding: 8px 16px;
+  border: 2px solid #222;
+  background: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-form button {
+  align-self: flex-start;
+}
+
+button:hover,
+button:focus-visible {
+  background: #222;
+  color: #fff;
+}
+
+.contact-list {
+  padding-left: 20px;
+  line-height: 1.8;
+  font-weight: 600;
+  color: #fff;
+}
+
+.footer {
+  padding: 12px 24px;
+  background: #fff;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-attachment: scroll;
+  }
+
+  .top-bar {
+    padding: 12px 16px;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .date {
+    width: 100%;
+  }
+
+  .container {
+    margin: 16px auto;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  .book {
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .top-bar {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .logo {
+    width: 100%;
+  }
+
+  .nav-links {
+    gap: 8px;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .date {
+    text-align: center;
+  }
+
+  .container {
+    padding: 0 10px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .book {
+    align-items: flex-start;
+  }
+
+  .book p {
+    font-size: 16px;
+  }
+
+  button,
+  input {
+    font-size: 16px;
+  }
+
+  .footer {
+    padding: 12px 16px;
+  }
+}
